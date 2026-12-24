@@ -20,7 +20,7 @@ Training projects built with sample data during my 2025 BI studies.
 |---|---|
 | Acme E-Bicycles Sales Dashboard (original above), [interactive web version](https://theonstoute-web.github.io/Theon-Stoute-1.0/acme-dashboard.html) | Power BI |
 | [Call Center Dashboard](https://public.tableau.com/app/profile/theon.stoute/viz/CallCenter_17539768022340/Dashboard2) | Tableau |
-| Acme Trading Product Returns: [by quarter](https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10_17538194715950/Dashboard2), [by region and category](https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10Page2/Dashboard1) | Tableau |
+| Acme Tracking Product Returns: [by quarter](https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10_17538194715950/Dashboard2), [by region and category](https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10Page2/Dashboard1) | Tableau |
 
 ## Tools I work with
 
