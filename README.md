@@ -4,9 +4,9 @@
 
 Personal portfolio site: projects, experience, skills and certifications.
 
-**[View the live site](https://theonstoute-web.github.io/Theon-Stoute-1.0/)**
+**[View the live site](https://theonstoute-web.github.io/Portfolio/)**
 
-[![Portfolio home page with a 3D data globe](preview.png)](https://theonstoute-web.github.io/Theon-Stoute-1.0/)
+[![Portfolio home page with a 3D data globe](preview.png)](https://theonstoute-web.github.io/Portfolio/)
 
 [LinkedIn](https://www.linkedin.com/in/theon-stoute-b691002b4) · [Tableau Public](https://public.tableau.com/app/profile/theon.stoute) · [Email](mailto:Stoute.Theon@outlook.com)
 
@@ -18,7 +18,7 @@ Training projects built with sample data during my 2025 BI studies.
 
 | Project | Tool |
 |---|---|
-| Acme E-Bicycles Sales Dashboard (original above), [interactive web version](https://theonstoute-web.github.io/Theon-Stoute-1.0/acme-dashboard.html) | Power BI |
+| Acme E-Bicycles Sales Dashboard (original above), [interactive web version](https://theonstoute-web.github.io/Portfolio/acme-dashboard.html) | Power BI |
 | [Call Center Dashboard](https://public.tableau.com/app/profile/theon.stoute/viz/CallCenter_17539768022340/Dashboard2) | Tableau |
 | Acme Tracking Product Returns: [by quarter](https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10_17538194715950/Dashboard2), [by region and category](https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10Page2/Dashboard1) | Tableau |
 
