@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Théon JVB Stoute | BI Analyst &amp; Cost Controller</title>
+<meta name="description" content="Théon JVB Stoute, Business Intelligence Analyst and Cost Controller. Power BI, Looker Studio, Tableau and SQL for executive reporting and forecasting.">
+<meta name="theme-color" content="#08090c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Théon JVB Stoute | BI Analyst &amp; Cost Controller">
+<meta property="og:description" content="Turning complex data into actionable insight with Power BI, Looker Studio, Tableau and SQL.">
+<meta property="og:url" content="https://theonstoute-web.github.io/Theon-Stoute-1.0/">
+<meta property="og:image" content="https://theonstoute-web.github.io/Theon-Stoute-1.0/preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Théon JVB Stoute portfolio home page">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://theonstoute-web.github.io/Theon-Stoute-1.0/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308090c'/%3E%3Cpath d='M8 9h16v4h-6v11h-4V13H8z' fill='%23ff5a36'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#08090c;--nav:#08090ccc;--fg:#eef0f4;--mute:#8b93a3;--line:#ffffff1f;--card:#ffffff08;--acc:#ff5a36;--dot:#8b93a3}
+.light{--bg:#f4f4f1;--nav:#f4f4f1cc;--fg:#101216;--mute:#5d6470;--line:#00000021;--card:#ffffffb0;--acc:#c2350f;--dot:#5d6470}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;transition:background .4s,color .4s;overflow-wrap:break-word}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:6px}
+nav{position:fixed;z-index:9;top:14px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;padding:4px 10px;border:1px solid var(--line);border-radius:99px;background:var(--nav);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);white-space:nowrap;font-size:14px}
+nav a,nav button{padding:8px 9px;text-decoration:none}
+nav a:hover,nav button:hover{color:var(--acc)}
+button{background:none;border:0;color:inherit;font:inherit;cursor:pointer}
+header{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:90px 8vw 60px;overflow:hidden}
+canvas{position:absolute;right:0;top:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+canvas.held{cursor:grabbing}
+.hero{position:relative;pointer-events:none}
+.hero a,.hero button{pointer-events:auto}
+.hero img{display:block;width:96px;height:96px;border-radius:50%;object-fit:cover}
+h1{font-size:clamp(2.9rem,10vw,7.5rem);line-height:.95;letter-spacing:-.05em;margin:24px 0}
+h2{font-size:13px;letter-spacing:.25em;text-transform:uppercase;color:var(--acc);margin-bottom:28px}
+h3{line-height:1.3;margin:4px 0}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.links a,.links button{padding:10px 18px;border:1px solid var(--line);border-radius:99px;background:var(--nav);text-decoration:none}
+.links a:hover,.links button:hover{border-color:var(--acc)}
+section{max-width:1000px;margin:auto;padding:80px 24px}
+.lead{font-size:clamp(1.2rem,2.6vw,1.5rem);max-width:34em;text-wrap:pretty}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+.card{display:block;padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--card);text-decoration:none;transition:transform .15s,border-color .2s;transform-style:preserve-3d}
+.card>*{transform:translateZ(22px)}
+a.card:hover{border-color:var(--acc)}
+.card img{display:block;width:100%;height:auto;border-radius:10px;margin-bottom:16px}
+small,.mute{color:var(--mute)}
+ul{padding-left:18px;margin-top:10px}
+li::marker{color:var(--acc)}
+.more{margin-top:28px}
+dialog{margin:auto;width:min(92vw,420px);padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--bg);color:var(--fg)}
+dialog::backdrop{background:#000a;backdrop-filter:blur(4px)}
+dialog h3{font-size:1.35rem;margin-bottom:8px}
+dialog label{display:block;margin:18px 0 6px;font-size:14px}
+dialog input{width:100%;padding:12px 14px;border:1px solid var(--mute);border-radius:12px;background:transparent;color:inherit;font:inherit;letter-spacing:.05em}
+.row{display:flex;gap:10px;margin-top:14px}
+.row button{flex:1;padding:11px;border:1px solid var(--line);border-radius:99px}
+.row .main{background:var(--fg);color:var(--bg);font-weight:600}
+#cvmsg{min-height:1.6em;margin-top:12px;font-size:14px}
+.intro{margin:-14px 0 24px}
+#projects .card{display:flex;flex-direction:column}
+.shot{display:block;margin-bottom:18px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.card .shot img{margin:0;border-radius:0;transition:scale .5s}
+.shot:hover img{scale:1.025}
+.tag{display:inline-block;margin-right:8px;padding:2px 10px;border:1px solid var(--acc);border-radius:99px;color:var(--acc);font-weight:600;font-size:12px}
+.go{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:auto;padding-top:16px;font-size:15px}
+.go a{text-underline-offset:.25em;text-decoration-color:var(--acc)}
+.go a:hover{color:var(--acc)}
+.feature{grid-column:1/-1}
+.feature h3{font-size:1.35rem}
+.split{display:grid;gap:4px 36px}
+.split ul{margin-top:8px}
+@media(min-width:760px){.split{grid-template-columns:1.1fr 1fr;align-items:end}}
+@media(min-width:850px){#work .card:last-child:nth-child(odd){grid-column:1/-1}}
+.js .reveal{opacity:0;translate:0 40px;transition:opacity .8s,translate .8s}
+.js .reveal.on{opacity:1;translate:0}
+footer{text-align:center;padding:100px 24px;border-top:1px solid var(--line)}
+footer a{font-size:clamp(1.15rem,4vw,2.4rem);text-underline-offset:.2em;text-decoration-thickness:1px}
+footer a:hover{color:var(--acc)}
+@media(min-width:901px){.six{grid-template-columns:repeat(6,1fr)}.six>*{grid-column:span 2}.six>:nth-child(n+4){grid-column:span 3}}
+@media(max-width:800px){canvas{opacity:.35}}
+@media(max-width:480px){nav{gap:0;padding:2px 4px;font-size:12.5px}nav a,nav button{padding:10px 7px}.wide{display:none}.card{padding:22px}section{padding:60px 20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <a href="#projects">Projects</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#certs">Certs</a><a href="#education" class="wide">Education</a><a href="#contact">Contact</a>
+  <button id="theme" type="button" aria-label="Light theme" aria-pressed="false">◐</button>
+</nav>
+
+<header>
+  <canvas id="globe" aria-hidden="true"></canvas>
+  <div class="hero">
+    <img src="photo.jpg" alt="Théon JVB Stoute" width="96" height="96">
+    <h1>Théon JVB<br>Stoute.</h1>
+    <p>Strategic B.I. Analyst · Cost Controller<br><span class="mute">5 years in financial operations · New York, USA</span></p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/theon-stoute-b691002b4" target="_blank" rel="me noopener">LinkedIn</a>
+      <a href="https://public.tableau.com/app/profile/theon.stoute" target="_blank" rel="noopener">Tableau</a>
+      <a id="github" href="https://github.com" target="_blank" rel="noopener" hidden>GitHub</a>
+      <button id="cvopen" type="button">CV 🔒</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="reveal">
+  <h2>Profile</h2>
+  <p class="lead">Turning complex data into actionable insight with Power BI, Looker Studio, Tableau and SQL, supporting executive decisions through strategic reporting and forecasting.</p>
+</section>
+
+<section id="projects" class="reveal">
+  <h2>Projects</h2>
+  <p class="mute intro">Training projects built with sample data during my 2025 BI studies.</p>
+  <div class="grid two">
+    <article class="card feature">
+      <a class="shot" href="proj-powerbi.jpg" target="_blank"><img src="proj-powerbi.jpg" width="976" height="553" alt="Power BI dashboard for Acme E-Bicycles with sales, profit, margin and discount figures, a monthly sales chart, a map, and bar charts by segment and country"></a>
+      <div class="split">
+        <div><small><b class="tag">Power BI</b> Aug 2025</small><h3>Acme E-Bicycles Sales Dashboard</h3><p>Sales, profit, margin and discounts by month, segment and country. Shown with the United States selected.</p></div>
+        <ul><li>Government customers bring in most of the profit</li><li>Enterprise is the only segment making a loss</li><li>Selecting a country updates every figure and chart</li></ul>
+      </div>
+      <p class="go"><a href="acme-dashboard.html">Try the interactive web version →</a><a href="proj-powerbi.jpg" target="_blank">Original Power BI screenshot ↗</a></p>
+    </article>
+    <article class="card">
+      <a class="shot" href="https://public.tableau.com/app/profile/theon.stoute/viz/CallCenter_17539768022340/Dashboard2" target="_blank" rel="noopener"><img src="proj-callcenter.png" width="960" height="640" loading="lazy" alt="Tableau call center dashboard showing bookings, total calls and unanswered calls by agent and restaurant"></a>
+      <small><b class="tag">Tableau</b> Jul 2025</small><h3>Call Center Dashboard</h3><p>Calls, bookings and answer times by team and agent for a restaurant booking service, covering 25,100 calls.</p>
+      <p class="go"><a href="https://public.tableau.com/app/profile/theon.stoute/viz/CallCenter_17539768022340/Dashboard2" target="_blank" rel="noopener">Open live dashboard ↗</a></p>
+    </article>
+    <article class="card">
+      <a class="shot" href="https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10_17538194715950/Dashboard2" target="_blank" rel="noopener"><img src="proj-returns.png" width="649" height="433" loading="lazy" alt="Tableau dashboard of product returns with sales, profit, return value and return ratio by quarter"></a>
+      <small><b class="tag">Tableau</b> Jul 2025</small><h3>Acme Trading Product Returns</h3><p>Return rates by quarter, region and product category from 2020 to 2023, covering 10,194 orders.</p>
+      <p class="go"><a href="https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10_17538194715950/Dashboard2" target="_blank" rel="noopener">Returns by quarter ↗</a><a href="https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10Page2/Dashboard1" target="_blank" rel="noopener">Region and category ↗</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="work" class="reveal">
+  <h2>Experience</h2>
+  <div class="grid two">
+    <article class="card"><small>2023 – Present · Volunteer</small><h3>English Coach</h3><p>English-speaking clubs for foreign learners</p>
+      <ul><li>Coach foreign learners in spoken English</li><li>Created and run two English-speaking clubs</li></ul></article>
+    <article class="card"><small>2022 – 2025</small><h3>Career Break</h3><p>Travel and family care</p>
+      <ul><li>Retrained in business intelligence in 2025</li></ul></article>
+    <article class="card"><small>Apr 2019 – Oct 2022</small><h3>Cost Controller | BI Analyst (Task Force)</h3><p>Blue Diamond Resorts, Antigua &amp; St. Lucia</p>
+      <ul><li>Resort performance dashboards</li><li>SAP (ERP) for purchase orders, invoices and stock control</li><li>SAP (ERP) for budgets, data entry and cost reports</li><li>Financial insights for senior management</li><li>SOP improvements from audits and BI reports</li></ul></article>
+    <article class="card"><small>Nov 2017 – Nov 2022 · Full-time, later weekends and urgent orders</small><h3>Cost Controller | Sales &amp; Marketing Supervisor | Commercial Seaman</h3><p>Stoute Fisheries Seafood Distribution, Antigua</p>
+      <ul><li>Increased net revenue by 25%</li><li>Maintained 75% customer retention</li><li>Power BI dashboards for cost trends and KPIs</li><li>Excel analysis for strategic planning</li><li>Monthly reports and forecasts to management</li><li>Financial management and policy compliance</li><li>Safety gear and equipment maintenance</li></ul></article>
+    <article class="card"><small>Jan 2018 – Apr 2019</small><h3>Inventory Control | Receiving Clerk | Lift Truck Operator</h3><p>First Choice Foods, Antigua</p>
+      <ul><li>Checked goods against invoices and purchase orders</li><li>Implemented internal controls and trained staff</li><li>Inventory reconciliations</li></ul></article>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h2>Skills</h2>
+  <div class="grid six">
+    <div class="card"><h3>BI Tools</h3><p>Power BI · Tableau · Looker Studio</p></div>
+    <div class="card"><h3>Data</h3><p>MySQL · SAP ERP · Excel</p></div>
+    <div class="card"><h3>Visualization</h3><p>Dashboards · Data Storytelling</p></div>
+    <div class="card"><h3>Analysis</h3><p>Forecasting · Cost Estimation · KPI Tracking</p></div>
+    <div class="card"><h3>People</h3><p>Communication · Stakeholder Engagement · Critical Thinking</p></div>
+  </div>
+</section>
+
+<section id="certs" class="reveal">
+  <h2>Certifications</h2>
+  <div class="grid two">
+    <div class="card"><small>Aug 2025</small><h3>BI Analyst Starter Program</h3><p>Learn BI Academy</p></div>
+    <div class="card"><small>Jul 2025</small><h3>Ultimate Guide to Looker Studio</h3><p>Learn BI Academy / Vitamin BI</p></div>
+  </div>
+  <p class="mute" style="margin-top:20px">Verification links are available to employers on request.</p>
+  <ul class="more"><li>Real Estate Solutions USA: Business Management Training (2026)</li><li>Cost Controller Training (2019)</li><li>Lift Truck Operator License (2017)</li><li>WHMIS: Occupational Health, Safety &amp; Industrial Hygiene (2017)</li></ul>
+</section>
+
+<section id="education" class="reveal">
+  <h2>Education</h2>
+  <div class="grid">
+    <div class="card"><small>Aug 2025</small><h3>Learn BI Academy</h3><p>Business Intelligence Analyst · Virtual, CA</p></div>
+    <div class="card"><small>Jun 2017</small><h3>Centennial College</h3><p>Business Management · GPA 3.785/4 · Canada</p></div>
+    <div class="card"><small>Jun 2014</small><h3>Gary Allan High School</h3><p>High School Diploma · Canada</p></div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <h2>Contact</h2>
+  <a href="mailto:Stoute.Theon@outlook.com">Stoute.Theon@outlook.com</a>
+</footer>
+
+<dialog id="cvbox" aria-labelledby="cvtitle">
+  <form id="cvform">
+    <h3 id="cvtitle">My CV is protected</h3>
+    <p class="mute">Employers can <a href="mailto:Stoute.Theon@outlook.com?subject=CV%20access%20request&amp;body=Name%3A%0ACompany%3A%0ARole%3A">email me for an access code</a>.</p>
+    <label for="cvcode">Access code</label>
+    <input id="cvcode" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+    <div class="row"><button type="button" id="cvclose">Close</button><button class="main" id="cvgo">Unlock CV</button></div>
+    <p id="cvmsg" role="status"></p>
+  </form>
+</dialog>
+
+<script>
+const $=s=>document.querySelectorAll(s);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Light/dark toggle, remembered between visits
+const root=document.documentElement, themeBtn=document.getElementById('theme');
+let dot, acc;
+function setTheme(light){
+  root.classList.toggle('light',light);
+  themeBtn.setAttribute('aria-pressed',light);
+  const css=getComputedStyle(root);
+  dot=css.getPropertyValue('--dot'); acc=css.getPropertyValue('--acc');
+  document.querySelector('meta[name=theme-color]').content=css.getPropertyValue('--bg').trim();
+}
+let saved; try{saved=localStorage.getItem('theme')}catch{}
+setTheme(saved==='light');
+themeBtn.onclick=()=>{
+  const light=!root.classList.contains('light');
+  setTheme(light);
+  try{localStorage.setItem('theme',light?'light':'dark')}catch{}
+};
+
+// GitHub button: on username.github.io it appears and links to that username
+const gh=location.hostname.match(/^([^.]+)\.github\.io$/);
+if(gh){const a=document.getElementById('github'); a.href='https://github.com/'+gh[1]; a.hidden=false;}
+
+// CV lock: cv.enc is AES-256 encrypted and is only readable with the access code
+const el=id=>document.getElementById(id), box=el('cvbox'), msg=el('cvmsg');
+el('cvopen').onclick=()=>{msg.textContent='';el('cvcode').value='';box.showModal();};
+el('cvclose').onclick=()=>box.close();
+el('cvform').onsubmit=async e=>{
+  e.preventDefault(); msg.textContent='Checking…'; el('cvgo').disabled=true;
+  try{
+    const res=await fetch('cv.enc'); if(!res.ok) throw new Error('missing');
+    const d=new Uint8Array(await res.arrayBuffer());
+    const code=el('cvcode').value.toUpperCase().replace(/[^A-Z0-9]/g,'');
+    const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(code),'PBKDF2',false,['deriveKey']);
+    const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:d.slice(0,16),iterations:600000},base,{name:'AES-GCM',length:256},false,['decrypt']);
+    const pdf=await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(16,28)},key,d.slice(28));
+    const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([pdf],{type:'application/pdf'}));
+    a.download='Theon-JVB-Stoute-CV.pdf'; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+    msg.textContent='Unlocked. Your download has started.';
+  }catch(err){ msg.textContent=err.name==='OperationError'?'That code is not right. Please check it and try again.':'The CV could not be loaded. Please email me instead.'; }
+  el('cvgo').disabled=false;
+};
+
+// Scroll reveal
+root.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}
+}));
+$('.reveal').forEach(el=>io.observe(el));
+
+// 3D card tilt (mouse only, so it never fights touch scrolling)
+if(!still) $('.card').forEach(c=>{
+  c.onpointermove=e=>{
+    if(e.pointerType!=='mouse') return;
+    const r=c.getBoundingClientRect();
+    const x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+    c.style.transform=`perspective(800px) rotateX(${-y*8}deg) rotateY(${x*8}deg)`;
+  };
+  c.onpointerleave=()=>c.style.transform='';
+});
+
+// 3D data globe
+const cv=document.getElementById('globe'), g=cv.getContext('2d');
+const N=600, pts=[...Array(N)].map((_,i)=>{
+  const y=1-2*(i+.5)/N, r=Math.sqrt(1-y*y), a=i*2.39996;
+  return [Math.cos(a)*r, y, Math.sin(a)*r];
+});
+let ry=0, rx=.3, drag=null, visible=true, last=0, W, H;
+function size(){
+  const d=Math.min(devicePixelRatio||1,2);
+  W=cv.clientWidth; H=cv.clientHeight;
+  cv.width=W*d; cv.height=H*d;
+  g.setTransform(d,0,0,d,0,0);
+}
+function draw(){
+  g.clearRect(0,0,W,H);
+  const R=Math.min(W,H)*.36, cx=W>800?W*.72:W/2;
+  const cy=Math.cos(ry), sy=Math.sin(ry), cX=Math.cos(rx), sX=Math.sin(rx);
+  pts.forEach(([x,y,z],i)=>{
+    const X=x*cy+z*sy, Z=z*cy-x*sy;
+    const Y=y*cX-Z*sX, D=y*sX+Z*cX;
+    const p=3/(3-D);
+    g.globalAlpha=(D+1.3)/2.3;
+    g.fillStyle=i%9?dot:acc;
+    g.beginPath(); g.arc(cx+X*R*p, H/2+Y*R*p, 1.6*p, 0, 7); g.fill();
+  });
+}
+function loop(t){
+  const dt=Math.min(t-last,50); last=t;      // same speed on 60 Hz and 120 Hz screens
+  if(visible){ if(!drag&&!still) ry+=dt*.00015; draw(); }
+  requestAnimationFrame(loop);
+}
+cv.onpointerdown=e=>{drag=[e.clientX,e.clientY]; cv.setPointerCapture(e.pointerId); cv.classList.add('held');};
+cv.onpointermove=e=>{
+  if(!drag) return;
+  ry+=(e.clientX-drag[0])*.006;
+  rx=Math.max(-1.4,Math.min(1.4,rx-(e.clientY-drag[1])*.006));
+  drag=[e.clientX,e.clientY];
+};
+cv.onpointerup=cv.onpointercancel=()=>{drag=null; cv.classList.remove('held');};
+new IntersectionObserver(([e])=>visible=e.isIntersecting).observe(cv);
+addEventListener('resize',size); size(); requestAnimationFrame(loop);
+</script>
+</body>
+</html>
