@@ -20,7 +20,7 @@ Training projects built with sample data during my 2025 BI studies.
 |---|---|
 | Acme E-Bicycles Sales Dashboard (original above), [interactive web version](https://theonstoute-web.github.io/Portfolio/acme-dashboard.html) | Power BI |
 | [Call Center Dashboard](https://public.tableau.com/app/profile/theon.stoute/viz/CallCenter_17539768022340/Dashboard2) | Tableau |
-| Acme Tracking Product Returns: [by quarter](https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10_17538194715950/Dashboard2), [by region and category](https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10Page2/Dashboard1) | Tableau |
+| Acme Trading Product Returns: [by quarter](https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10_17538194715950/Dashboard2), [by region and category](https://public.tableau.com/app/profile/theon.stoute/viz/TableauModule10Page2/Dashboard1) | Tableau |
 
 ## Tools I work with
 
@@ -55,4 +55,4 @@ Plain HTML, CSS and JavaScript, with no libraries or build step.
 | `proj-powerbi.jpg`, `proj-callcenter.png`, `proj-returns.png` | Project screenshots |
 | `preview.png` | Screenshot used in this README |
 
-To run it locally, open `index.html` in a browser. The CV unlock only works on the published site.
+To run it locally, open `index.html` in a browser, or serve the folder with any local web server (for example `python -m http.server`). The CV unlock needs the files to be served over http, so it will not work when the page is opened straight from disk.
